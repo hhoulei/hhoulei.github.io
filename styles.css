@@ -258,3 +258,6 @@ footer{background:#0e1c28;color:white}.footer-inner{max-width:var(--max);margin:
   }
 
 }
+
+/* Additional managed patents retain the original card layout. */
+.patent-list{display:grid;gap:12px}

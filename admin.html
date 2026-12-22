@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>个人主页管理 · Lei Hou</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="admin-header"><div><a href="index.html" class="brand">HL<span>.</span></a><h1>个人主页管理</h1></div><a href="index.html">返回主页 ↗</a></header>
+<main class="admin-shell">
+  <section class="connect-panel" aria-label="发布设置">
+    <div class="connection-intro"><div><h2>发布设置</h2><p id="connection-state">未连接 GitHub · 可先编辑并导出数据文件</p></div><details id="token-help"><summary>首次使用：配置发布权限</summary><p>在 GitHub 创建仅限 <strong>hhoulei/hhoulei.github.io</strong> 仓库的 fine-grained token（Contents: Read and write，设置合适的有效期），然后在这里输入。令牌只在本次页面会话的内存中使用，只会发送到 GitHub 官方 API，不会写入文件或保存在浏览器中。</p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">创建专用令牌 ↗</a> · <a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens" target="_blank" rel="noopener noreferrer">GitHub 官方说明 ↗</a></details></div>
+    <div class="connection-actions"><label for="token" class="sr-only">GitHub 专用令牌</label><input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="GitHub 专用令牌（不保存）"><button id="connect" type="button">连接 GitHub</button><button id="disconnect" type="button" hidden>断开连接</button></div>
+    <div class="publish-bar"><span id="draft-state" aria-live="polite">暂无未发布修改</span><button id="export" type="button" class="secondary">导出数据文件</button><a class="secondary link-button" href="https://github.com/hhoulei/hhoulei.github.io/edit/main/site-data.js" target="_blank" rel="noopener noreferrer">手动替换数据 ↗</a><button id="publish" type="button" class="primary" disabled>发布全部改动</button></div>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </section>
+  <div class="workspace">
+    <nav id="categories" class="sidebar" aria-label="内容栏目"></nav>
+    <section class="workspace-main">
+      <div class="section-top"><div><h2 id="section-title"></h2><p id="section-count"></p></div><button id="add" type="button" class="primary">+ 新增条目</button></div>
+      <label class="search-label" for="search">检索当前栏目</label><input id="search" type="search" placeholder="搜索标题、作者或关键词">
+      <div id="records" class="records"></div>
+      <section id="editor" class="editor" hidden><div class="editor-heading"><h3 id="editor-title">编辑条目</h3><button id="close-editor" type="button" class="secondary">关闭</button></div><form id="entry-form"><div id="fields" class="field-grid"></div><div class="form-actions"><button type="submit" class="primary">保存本条</button><button id="cancel" type="button" class="secondary">取消</button></div></form><p id="form-error" role="alert"></p></section>
+    </section>
+  </div>
+</main>
+<script src="site-data.js"></script><script src="admin.js"></script>
+</body>
+</html>
