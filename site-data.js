@@ -305,7 +305,7 @@ window.SITE_DATA = {
       "peakIF": "7.4",
       "url": "https://doi.org/10.1016/j.neuroimage.2026.122267",
       "doi": "10.1016/j.neuroimage.2026.122267",
-      "note": null
+      "note": "Alphabetical author order（作者按姓氏字母序）"
     },
     {
       "year": 2026,
