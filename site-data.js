@@ -319,7 +319,7 @@ window.SITE_DATA = {
         "Hao Chen"
       ],
       "type": "article",
-      "cas": "2区",
+      "cas": "1区（小类）",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbag473",
       "doi": "10.1093/bib/bbag473",
@@ -408,7 +408,7 @@ window.SITE_DATA = {
         "Hongkai Li"
       ],
       "type": "article",
-      "cas": "2区",
+      "cas": "1区（小类）",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbag019",
       "doi": "10.1093/bib/bbag019",
@@ -621,7 +621,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "2区",
+      "cas": "1区（小类）",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbae086",
       "doi": "10.1093/bib/bbae086",
