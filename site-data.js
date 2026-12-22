@@ -289,6 +289,44 @@ window.SITE_DATA = {
   "publications": [
     {
       "year": 2026,
+      "month": "Nov",
+      "title": "A statistical framework for integrative imaging genomics with biclustering and ensemble penalized regression in Alzheimer’s disease",
+      "venue": "NeuroImage",
+      "authors": [
+        "Hao Chen",
+        "Yong He",
+        "Lei Hou",
+        "Lei Liu",
+        "Chencheng Ma",
+        "Alzheimer’s Disease Neuroimaging Initiative"
+      ],
+      "type": "article",
+      "cas": "2区 · TOP",
+      "peakIF": "7.4",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122267",
+      "doi": "10.1016/j.neuroimage.2026.122267",
+      "note": null
+    },
+    {
+      "year": 2026,
+      "month": "Sep",
+      "title": "TL-HDMR: a transfer learning framework for advancing equitable causal inference reveals metabolic signatures of stroke across multiple ancestries",
+      "venue": "Briefings in Bioinformatics",
+      "authors": [
+        "Lei Hou",
+        "Xiao-Hua Zhou",
+        "Fuzhong Xue",
+        "Hao Chen"
+      ],
+      "type": "article",
+      "cas": "2区",
+      "peakIF": "14.0",
+      "url": "https://doi.org/10.1093/bib/bbag473",
+      "doi": "10.1093/bib/bbag473",
+      "note": null
+    },
+    {
+      "year": 2026,
       "month": "Jul",
       "title": "Genetic prioritization of HSDL2 in suicide and intentional self-harm: multi-omics evidence linking lipid metabolism and neuronal vulnerability",
       "venue": "BMC Medicine",
