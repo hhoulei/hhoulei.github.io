@@ -301,7 +301,7 @@ window.SITE_DATA = {
         "Alzheimer’s Disease Neuroimaging Initiative"
       ],
       "type": "article",
-      "cas": "2区 · TOP",
+      "cas": "1区 · TOP",
       "peakIF": "7.4",
       "url": "https://doi.org/10.1016/j.neuroimage.2026.122267",
       "doi": "10.1016/j.neuroimage.2026.122267",
@@ -319,7 +319,7 @@ window.SITE_DATA = {
         "Hao Chen"
       ],
       "type": "article",
-      "cas": "1区（小类）",
+      "cas": "1区",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbag473",
       "doi": "10.1093/bib/bbag473",
@@ -386,7 +386,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "2区 · TOP",
+      "cas": "1区 · TOP",
       "peakIF": "9.7",
       "url": "https://doi.org/10.1093/ije/dyag091",
       "doi": "10.1093/ije/dyag091",
@@ -408,7 +408,7 @@ window.SITE_DATA = {
         "Hongkai Li"
       ],
       "type": "article",
-      "cas": "1区（小类）",
+      "cas": "1区",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbag019",
       "doi": "10.1093/bib/bbag019",
@@ -485,7 +485,7 @@ window.SITE_DATA = {
         "Hongkai Li"
       ],
       "type": "article",
-      "cas": "3区",
+      "cas": "2区",
       "peakIF": "4.6",
       "url": "https://doi.org/10.1186/s12874-025-02707-x",
       "doi": "10.1186/s12874-025-02707-x",
@@ -621,7 +621,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "1区（小类）",
+      "cas": "1区",
       "peakIF": "14.0",
       "url": "https://doi.org/10.1093/bib/bbae086",
       "doi": "10.1093/bib/bbae086",
@@ -674,7 +674,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "3区",
+      "cas": "2区",
       "peakIF": "4.6",
       "url": "https://doi.org/10.1186/s12888-023-05203-y",
       "doi": "10.1186/s12888-023-05203-y",
@@ -952,7 +952,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "3区",
+      "cas": "2区",
       "peakIF": "4.7",
       "url": "https://doi.org/10.2188/jea.JE20200305",
       "doi": "10.2188/jea.JE20200305",
@@ -973,7 +973,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "3区",
+      "cas": "2区",
       "peakIF": "3.0",
       "url": "https://doi.org/10.1177/09622802221084599",
       "doi": "10.1177/09622802221084599",
@@ -1340,7 +1340,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "3区",
+      "cas": "2区",
       "peakIF": "4.6",
       "url": "https://doi.org/10.1186/s12874-020-01049-0",
       "doi": "10.1186/s12874-020-01049-0",
@@ -1392,7 +1392,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "2区",
+      "cas": "1区",
       "peakIF": "5.4",
       "url": "https://doi.org/10.1186/s12937-020-00582-4",
       "doi": "10.1186/s12937-020-00582-4",
@@ -1445,7 +1445,7 @@ window.SITE_DATA = {
         "Fuzhong Xue"
       ],
       "type": "article",
-      "cas": "2区",
+      "cas": "2区 · TOP",
       "peakIF": "6.4",
       "url": "https://doi.org/10.1186/s10020-019-0133-y",
       "doi": "10.1186/s10020-019-0133-y",

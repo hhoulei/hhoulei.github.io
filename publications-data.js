@@ -1,6 +1,44 @@
 window.PUBLICATIONS = [
   {
     "year": 2026,
+    "month": "Nov",
+    "title": "A statistical framework for integrative imaging genomics with biclustering and ensemble penalized regression in Alzheimer’s disease",
+    "venue": "NeuroImage",
+    "authors": [
+      "Hao Chen",
+      "Yong He",
+      "Lei Hou",
+      "Lei Liu",
+      "Chencheng Ma",
+      "Alzheimer’s Disease Neuroimaging Initiative"
+    ],
+    "type": "article",
+    "cas": "1区 · TOP",
+    "peakIF": "7.4",
+    "url": "https://doi.org/10.1016/j.neuroimage.2026.122267",
+    "doi": "10.1016/j.neuroimage.2026.122267",
+    "note": "Alphabetical author order（作者按姓氏字母序）"
+  },
+  {
+    "year": 2026,
+    "month": "Sep",
+    "title": "TL-HDMR: a transfer learning framework for advancing equitable causal inference reveals metabolic signatures of stroke across multiple ancestries",
+    "venue": "Briefings in Bioinformatics",
+    "authors": [
+      "Lei Hou",
+      "Xiao-Hua Zhou",
+      "Fuzhong Xue",
+      "Hao Chen"
+    ],
+    "type": "article",
+    "cas": "1区",
+    "peakIF": "14.0",
+    "url": "https://doi.org/10.1093/bib/bbag473",
+    "doi": "10.1093/bib/bbag473",
+    "note": null
+  },
+  {
+    "year": 2026,
     "month": "Jul",
     "title": "Genetic prioritization of HSDL2 in suicide and intentional self-harm: multi-omics evidence linking lipid metabolism and neuronal vulnerability",
     "venue": "BMC Medicine",
@@ -60,7 +98,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "2区 · TOP",
+    "cas": "1区 · TOP",
     "peakIF": "9.7",
     "url": "https://doi.org/10.1093/ije/dyag091",
     "doi": "10.1093/ije/dyag091",
@@ -82,7 +120,7 @@ window.PUBLICATIONS = [
       "Hongkai Li"
     ],
     "type": "article",
-    "cas": "2区",
+    "cas": "1区",
     "peakIF": "14.0",
     "url": "https://doi.org/10.1093/bib/bbag019",
     "doi": "10.1093/bib/bbag019",
@@ -159,7 +197,7 @@ window.PUBLICATIONS = [
       "Hongkai Li"
     ],
     "type": "article",
-    "cas": "3区",
+    "cas": "2区",
     "peakIF": "4.6",
     "url": "https://doi.org/10.1186/s12874-025-02707-x",
     "doi": "10.1186/s12874-025-02707-x",
@@ -180,7 +218,10 @@ window.PUBLICATIONS = [
     "peakIF": "18.1",
     "url": "https://doi.org/10.1038/s41467-025-62823-6",
     "doi": "10.1038/s41467-025-62823-6",
-    "note": null
+    "note": null,
+    "selectedOrder": 1,
+    "code": "MR-EILLS",
+    "selectedVenue": "NATURE COMMUNICATIONS"
   },
   {
     "year": 2025,
@@ -232,7 +273,10 @@ window.PUBLICATIONS = [
     "peakIF": "11.0",
     "url": "https://doi.org/10.1016/j.ajhg.2024.11.006",
     "doi": "10.1016/j.ajhg.2024.11.006",
-    "note": "Online 2024"
+    "note": "Online 2024",
+    "selectedOrder": 2,
+    "code": "TEMR",
+    "selectedVenue": "AJHG"
   },
   {
     "year": 2024,
@@ -289,11 +333,14 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "2区",
+    "cas": "1区",
     "peakIF": "14.0",
     "url": "https://doi.org/10.1093/bib/bbae086",
     "doi": "10.1093/bib/bbae086",
-    "note": null
+    "note": null,
+    "selectedOrder": 3,
+    "code": "MRSL",
+    "selectedVenue": "BRIEFINGS IN BIOINFORMATICS"
   },
   {
     "year": 2024,
@@ -339,7 +386,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "3区",
+    "cas": "2区",
     "peakIF": "4.6",
     "url": "https://doi.org/10.1186/s12888-023-05203-y",
     "doi": "10.1186/s12888-023-05203-y",
@@ -617,7 +664,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "3区",
+    "cas": "2区",
     "peakIF": "4.7",
     "url": "https://doi.org/10.2188/jea.JE20200305",
     "doi": "10.2188/jea.JE20200305",
@@ -638,7 +685,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "3区",
+    "cas": "2区",
     "peakIF": "3.0",
     "url": "https://doi.org/10.1177/09622802221084599",
     "doi": "10.1177/09622802221084599",
@@ -1005,7 +1052,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "3区",
+    "cas": "2区",
     "peakIF": "4.6",
     "url": "https://doi.org/10.1186/s12874-020-01049-0",
     "doi": "10.1186/s12874-020-01049-0",
@@ -1057,7 +1104,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "2区",
+    "cas": "1区",
     "peakIF": "5.4",
     "url": "https://doi.org/10.1186/s12937-020-00582-4",
     "doi": "10.1186/s12937-020-00582-4",
@@ -1110,7 +1157,7 @@ window.PUBLICATIONS = [
       "Fuzhong Xue"
     ],
     "type": "article",
-    "cas": "2区",
+    "cas": "2区 · TOP",
     "peakIF": "6.4",
     "url": "https://doi.org/10.1186/s10020-019-0133-y",
     "doi": "10.1186/s10020-019-0133-y",
