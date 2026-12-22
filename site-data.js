@@ -259,6 +259,13 @@ window.SITE_DATA = {
   "talks": [
     {
       "year": "2026",
+      "titleZh": "第八次中国医药教育协会新生儿学术大会暨中国医药教育协会新生儿专业委员会2026学术年会（10月16日，新生儿青年学者会议分会场）｜报告：从平均效应到风险曲线：多中心医学数据中的非线性因果推断",
+      "titleEn": "8th China Medical Education Association Neonatology Academic Conference and 2026 Annual Meeting of the Neonatology Committee (October 16, Young Scholars Session) | Talk: From Average Effects to Risk Curves: Nonlinear Causal Inference in Multicenter Medical Data",
+      "typeZh": "学术报告 · 讨论专家",
+      "typeEn": "Academic talk · Expert discussant"
+    },
+    {
+      "year": "2026",
       "titleZh": "中国现场统计学会因果推断分会",
       "titleEn": "中国现场统计学会因果推断分会",
       "typeZh": "学术报告",
